@@ -52,3 +52,4 @@ class PromotionItem(scrapy.Item):
     promotion_code = scrapy.Field()
     scraped_at = scrapy.Field()
 
+
