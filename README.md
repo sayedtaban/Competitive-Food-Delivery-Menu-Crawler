@@ -96,7 +96,6 @@ playwright install chromium
 # Copy example env file
 cp env.example .env
 
-# Edit .env file with your credentials
 BIGQUERY_PROJECT_ID=your-project-id
 BIGQUERY_DATASET_ID=food_delivery_data
 GOOGLE_APPLICATION_CREDENTIALS=path/to/credentials.json
