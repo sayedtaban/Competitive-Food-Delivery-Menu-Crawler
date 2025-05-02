@@ -53,3 +53,4 @@ class PromotionItem(scrapy.Item):
     scraped_at = scrapy.Field()
 
 
+
